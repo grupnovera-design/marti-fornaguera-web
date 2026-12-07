@@ -508,6 +508,13 @@ html.mf-inhero .mf-fab{transform:translateY(140%);opacity:0;pointer-events:none}
 .mf-vall{text-align:left;margin:10px 0 18px}
 }
 @media(max-width:760px){.mf-head{transition:transform .3s cubic-bezier(.2,.8,.2,1)!important;will-change:transform}html.mf-hidehead .mf-head{transform:translateY(-110%)}}
+@media(max-width:760px){
+.mf-pst{display:flex!important;flex-direction:column!important;gap:6px!important}
+.mf-pst>div{display:grid!important;grid-template-columns:76px 1fr;column-gap:12px;align-items:center;padding:10px 12px!important}
+.mf-pst b{grid-row:1/3;font-size:21px!important}
+.mf-pst span{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;font-size:13px!important;line-height:1.35!important;margin:0!important}
+.mf-pst em{grid-column:2;font-size:11px!important;margin-top:3px!important}
+}
 </style>
 
 <style>html,body{margin:0}</style>
@@ -679,29 +686,9 @@ html.mf-inhero .mf-fab{transform:translateY(140%);opacity:0;pointer-events:none}
         
           
         
-          <figure class="mf-mq-card mf-dupc mf-long" aria-hidden="false" tabindex="0">
-            <div style="background:#fff;border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;height:100%;box-sizing:border-box">
-              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-                <span style="font-size:14px;letter-spacing:.18em;color:#5A5F6B;font-weight:500">VENDA</span>
-                <span aria-label="5 estrelles" style="color:#E0A21A;font-size:14px;letter-spacing:2px">★★★★★</span>
-              </div>
-              <blockquote class="mf-q" style="margin:0;font-size:16px;line-height:1.45;color:#1B2230">«Tenia el local a la venda des de feia anys i no sortia. En Martí va trobar la manera: va buscar un inquilí i el va vendre a un inversor. Gestió impecable de principi a fi. Tan content que ara li he deixat un pis per vendre.»</blockquote><span class="mf-qmore" aria-hidden="true">Llegir-la sencera +</span>
-              <p style="margin:0;font-size:14px;color:#3B4352;background:#F6F5F2;border-radius:10px;padding:7px 11px">Local anys a la venda: inquilí al 8 % i venda a un inversor.</p>
-              <figcaption style="margin-top:auto;font-size:14px;color:#5A5F6B">Propietari · local comercial</figcaption>
-            </div>
-          </figure>
+          
         
-          <figure class="mf-mq-card mf-dupc mf-long" aria-hidden="false" tabindex="0">
-            <div style="background:#fff;border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px;height:100%;box-sizing:border-box">
-              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-                <span style="font-size:14px;letter-spacing:.18em;color:#5A5F6B;font-weight:500">VENDA</span>
-                <span aria-label="5 estrelles" style="color:#E0A21A;font-size:14px;letter-spacing:2px">★★★★★</span>
-              </div>
-              <blockquote class="mf-q" style="margin:0;font-size:16px;line-height:1.45;color:#1B2230">«Teníem el nostre pis a la venda des de feia 4 anys, alt de preu. En Martí va arribar amb una compradora. Cobrava de la part compradora, cosa que ja va descomptar del preu que teníem, i a nosaltres no ens va cobrar res. Ens ha tractat d'una manera molt personalitzada. Ara vivim a les afores de Barcelona, a prop dels nostres néts. Molt i molt contents.»</blockquote><span class="mf-qmore" aria-hidden="true">Llegir-la sencera +</span>
-              <p style="margin:0;font-size:14px;color:#3B4352;background:#F6F5F2;border-radius:10px;padding:7px 11px">Pis 4 anys a la venda: venut amb una compradora que ja tenia.</p>
-              <figcaption style="margin-top:auto;font-size:14px;color:#5A5F6B">Propietaris · pis familiar</figcaption>
-            </div>
-          </figure>
+          
         
           
         
@@ -1025,7 +1012,7 @@ html.mf-inhero .mf-fab{transform:translateY(140%);opacity:0;pointer-events:none}
       <div class="mf-hon-r">
         <p style="margin:0;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#5A5F6B">La mateixa casa, dos preus de sortida</p>
         <img class="mf-pimg mf-pimg-d" src="assets/d2a89c9311fa.webp" alt="Gràfic: una casa que surt un 15% per sobre del valor de mercat fa tres rebaixes del 5% i, després de negociar un 3,5%, es ven a l'onzè mes un 5% per sota del valor de mercat. La mateixa casa a preu de mercat es ven en 65 dies pel que val." loading="lazy">
-        <img class="mf-pimg mf-pimg-m" src="assets/eecca14b62e5.webp" alt="Gràfic: una casa que surt un 15% per sobre del valor de mercat fa tres rebaixes del 5% i, després de negociar un 3,5%, es ven a l'onzè mes un 5% per sota del valor de mercat. La mateixa casa a preu de mercat es ven en 65 dies pel que val." loading="lazy">
+        <img class="mf-pimg mf-pimg-m" src="assets/eecca14b62e5.webp" alt="" aria-hidden="true" loading="lazy">
         <div class="mf-pst">
           <div><b>−20,7%</b><span>Diferència mitjana entre el preu anunciat i el preu real de venda a la província de Girona.</span><em>idealista i Comissió Europea · 2010–2018</em></div>
           <div><b>−14,9%</b><span>La mateixa diferència a tot Espanya, amb més de 500.000 anuncis comparats amb la venda real.</span><em>Galesi et al., 2020</em></div>
@@ -1803,7 +1790,7 @@ html.mf-inhero .mf-fab{transform:translateY(140%);opacity:0;pointer-events:none}
       <div class="mf-hon-r">
         <p style="margin:0;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#5A5F6B">La mateixa casa, dos preus de sortida</p>
         <img class="mf-pimg mf-pimg-d" src="assets/d2a89c9311fa.webp" alt="Gràfic: una casa que surt un 15% per sobre del valor de mercat fa tres rebaixes del 5% i, després de negociar un 3,5%, es ven a l'onzè mes un 5% per sota del valor de mercat. La mateixa casa a preu de mercat es ven en 65 dies pel que val." loading="lazy">
-        <img class="mf-pimg mf-pimg-m" src="assets/eecca14b62e5.webp" alt="Gràfic: una casa que surt un 15% per sobre del valor de mercat fa tres rebaixes del 5% i, després de negociar un 3,5%, es ven a l'onzè mes un 5% per sota del valor de mercat. La mateixa casa a preu de mercat es ven en 65 dies pel que val." loading="lazy">
+        <img class="mf-pimg mf-pimg-m" src="assets/eecca14b62e5.webp" alt="" aria-hidden="true" loading="lazy">
         <div class="mf-pst">
           <div><b>−20,7%</b><span>Diferència mitjana entre el preu anunciat i el preu real de venda a la província de Girona.</span><em>idealista i Comissió Europea · 2010–2018</em></div>
           <div><b>−14,9%</b><span>La mateixa diferència a tot Espanya, amb més de 500.000 anuncis comparats amb la venda real.</span><em>Galesi et al., 2020</em></div>
